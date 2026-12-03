@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TWIN-OP // ARCHIVE DROP 01 — CREAZY KING OF-DESINGN</title>
+
+  <!-- Google Fonts: Oswald (Display) & Space Grotesk (Mono/Sans Technical) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso superior de lectura -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       1. NAVBAR
+       ======================================================================== -->
+  <header class="site-header">
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#producto" class="text-caption">La Prenda</a>
+      <a href="#nosotros" class="text-caption">Nosotros</a>
+      <a href="#galeria" class="text-caption">Galería</a>
+      <a href="#especificaciones" class="text-caption">Medidas</a>
+    </nav>
+
+    <a href="#" class="brand-logo-wrap" aria-label="TWIN-OP Inicio">
+      <img src="img/logo-twin-op.png" alt="TWIN-OP Logo" class="brand-logo" />
+    </a>
+
+    <div class="nav-actions">
+      <a href="#nosotros" class="mobile-nav-link text-micro">Nosotros</a>
+      <a href="#galeria" class="mobile-nav-link text-micro">Galería</a>
+      <button id="openCartBtn" class="cart-trigger text-caption" type="button">
+        BOLSA [<span id="cartCount">0</span>]
+      </button>
+    </div>
+  </header>
+
+  <!-- Cinta editorial continua -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track text-micro">
+      <span>TWIN-OP // BELIEVE IN YOURSELF</span>
+      <span>●</span>
+      <span>CREAZY KING OF-DESINGN</span>
+      <span>●</span>
+      <span>100% ALGODÓN 240 GSM</span>
+      <span>●</span>
+      <span>LAVADO ÁCIDO ARTESANAL</span>
+      <span>●</span>
+      <span>TWIN-OP // BELIEVE IN YOURSELF</span>
+      <span>●</span>
+      <span>CREAZY KING OF-DESINGN</span>
+      <span>●</span>
+      <span>100% ALGODÓN 240 GSM</span>
+      <span>●</span>
+      <span>LAVADO ÁCIDO ARTESANAL</span>
+      <span>●</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       2. SPLIT HERO SECTION (50% GALERÍA / 50% COMPRA)
+       ======================================================================== -->
+  <main id="producto" class="hero-split">
+    <div class="hero-media">
+      <span id="mediaSpecTag" class="media-spec-tag text-micro">VISTA 01 // MODELO FRENTE (TALLA L)</span>
+      <img
+        id="heroMainImage"
+        src="img/modelo-azotea-frente.jpg"
+        alt="Playera TWIN-OP Lavado Ácido Frente"
+        class="hero-main-img"
+      />
+
+      <div class="hero-thumbs" role="group" aria-label="Cambiar vista del producto">
+        <button
+          type="button"
+          class="thumb-btn active"
+          data-img="img/modelo-azotea-frente.jpg"
+          data-label="VISTA 01 // MODELO FRENTE (TALLA L)"
+          aria-label="Ver foto frente"
+        >
+          <img src="img/modelo-azotea-frente.jpg" alt="Miniatura frente" />
+        </button>
+        <button
+          type="button"
+          class="thumb-btn"
+          data-img="img/modelo-callejon-espalda.jpg"
+          data-label="VISTA 02 // GRÁFICO TRASERO BELIEVE IN YOURSELF"
+          aria-label="Ver foto espalda"
+        >
+          <img src="img/modelo-callejon-espalda.jpg" alt="Miniatura espalda" />
+        </button>
+        <button
+          type="button"
+          class="thumb-btn"
+          data-img="img/modelo-estudio-hueso.jpg"
+          data-label="VISTA 03 // ESTUDIO CORTE OVERSIZED"
+          aria-label="Ver foto estudio"
+        >
+          <img src="img/modelo-estudio-hueso.jpg" alt="Miniatura estudio" />
+        </button>
+        <button
+          type="button"
+          class="thumb-btn"
+          data-img="img/modelos-duo-calle.jpg"
+          data-label="VISTA 04 // CAMPAÑA URBANA EN CALLE"
+          aria-label="Ver campaña en calle"
+        >
+          <img src="img/modelos-duo-calle.jpg" alt="Miniatura campaña calle" />
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-buy-panel reveal-on-scroll">
+      <p class="drop-meta text-micro">ARCHIVE DROP 01 // EDICIÓN LIMITADA</p>
+      <h1 class="product-title font-display">CREAZY KING OF-DESINGN TEE</h1>
+      <p class="product-price">$600 MXN</p>
+
+      <p class="product-summary">
+        Playera de corte <strong>boxy oversized</strong> confeccionada en algodón pesado de 240 GSM con proceso artesanal de lavado ácido carbón y serigrafía en tono arena vintage.
+      </p>
+
+      <div class="size-header">
+        <span class="text-caption">
+          SELECCIONA TU TALLA: <strong id="selectedSizeLabel" class="size-active-label">L</strong>
+        </span>
+        <button id="openSizeModal" class="size-guide-link text-micro" type="button">GUÍA DE TALLAS</button>
+      </div>
+
+      <div class="size-grid" role="radiogroup" aria-label="Tallas disponibles">
+        <button type="button" class="size-btn" data-size="S">S</button>
+        <button type="button" class="size-btn" data-size="M">M</button>
+        <button type="button" class="size-btn selected" data-size="L">L</button>
+        <button type="button" class="size-btn" data-size="XL">XL</button>
+      </div>
+
+      <div class="cta-stack">
+        <button id="addToCartBtn" class="btn-primary text-caption" type="button">
+          AGREGAR A LA BOLSA — $699 MXN
+        </button>
+        <a href="#galeria" class="btn-ghost text-caption">
+          EXPLORAR GALERÍA
+        </a>
+      </div>
+
+      <div class="micro-trust text-micro">
+        <span>● ENVÍOS A TODO MÉXICO</span>
+        <span>● STOCK LIMITADO</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       3. NOSOTROS — MANIFIESTO DE ESTILO
+       ======================================================================== -->
+  <section id="nosotros" class="about-section">
+    <div class="about-left reveal-on-scroll">
+      <p class="section-eyebrow text-micro">NOSOTROS // IDENTIDAD TWIN-OP</p>
+      <h2 class="font-display about-title">NO ES SOLO ROPA. ES POSTURA EN LA CALLE.</h2>
+      <p class="about-lead">
+        <strong>TWIN-OP</strong> nace bajo la premisa de <em>"CREAZY KING OF-DESINGN"</em> y <em>"BELIEVE IN YOURSELF"</em>: crear piezas con carácter propio, alejadas de lo genérico, donde el peso de la tela, el desgaste del lavado ácido y el mensaje gráfico hablan por sí solos.
+      </p>
+      <p class="about-body">
+        Cada prenda se trabaja como un archivo visual: silueta amplia, hombros caídos y acabados con textura real pensados para moverse entre el concreto, la ciudad y el día a día sin perder presencia.
+      </p>
+    </div>
+
+    <div class="about-right reveal-on-scroll">
+      <div class="pillar-card">
+        <span class="pillar-num text-micro">01 // ACTITUD</span>
+        <h3 class="font-display pillar-heading">IDENTIDAD SIN FILTROS</h3>
+        <p class="pillar-text">Gráficos con intención directa y estética urbana cruda que conectan con quien construye su propio estilo.</p>
+      </div>
+
+      <div class="pillar-card">
+        <span class="pillar-num text-micro">02 // TEXTURA</span>
+        <h3 class="font-display pillar-heading">LAVADO CON HISTORIA</h3>
+        <p class="pillar-text">El acabado gris carbón con matices envejecidos hace que cada camiseta tenga una lectura visual única.</p>
+      </div>
+
+      <div class="pillar-card">
+        <span class="pillar-num text-micro">03 // SILUETA</span>
+        <h3 class="font-display pillar-heading">CORTE BOXY OVERSIZED</h3>
+        <p class="pillar-text">Proporciones equilibradas y caída firme en algodón de 240 GSM para un porte cómodo y estructurado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. GALERÍA CURADA (SUPERFICIE WARM BONE #F4F1EA + VISOR AMPLIADO)
+       ======================================================================== -->
+  <section id="galeria" class="gallery-section">
+    <div class="gallery-header reveal-on-scroll">
+      <div>
+        <p class="gallery-eyebrow text-micro">ARCHIVO VISUAL // TOCA CUALQUIER FOTO PARA AMPLIAR</p>
+        <h2 class="font-display">GALERÍA</h2>
+      </div>
+      <p class="text-micro gallery-subnote">DROP 01 // FRENTE, ESPALDA Y ESTILO URBANO</p>
+    </div>
+
+    <div class="gallery-grid">
+      <figure
+        class="gallery-card gallery-card--featured reveal-on-scroll"
+        data-src="img/modelos-duo-calle.jpg"
+        data-code="ARCH-01 // CAMPAÑA CALLEJERA"
+        data-desc="Dos looks en calle de ladrillo y concreto — frente y espalda en movimiento."
+      >
+        <img src="img/modelos-duo-calle.jpg" alt="Dos modelos con playera TWIN-OP en calle urbana" />
+        <figcaption class="gallery-bar">
+          <span class="text-micro">ARCH-01 // CALLE URBANA</span>
+          <span class="text-micro">AMPLIAR [+]</span>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-card reveal-on-scroll"
+        data-src="img/modelo-azotea-frente.jpg"
+        data-code="ARCH-02 // AZOTEA AL ATARDECER"
+        data-desc="Modelo masculino vistiendo talla L — corte boxy y estampado frontal."
+      >
+        <img src="img/modelo-azotea-frente.jpg" alt="Modelo masculino en azotea urbana" />
+        <figcaption class="gallery-bar">
+          <span class="text-micro">ARCH-02 // TALLA L</span>
+          <span class="text-micro">AMPLIAR [+]</span>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-card reveal-on-scroll"
+        data-src="img/modelo-callejon-espalda.jpg"
+        data-code="ARCH-03 // ESPALDA BELIEVE IN YOURSELF"
+        data-desc="Modelo femenina en callejón de concreto mostrando el gráfico trasero en tono arena."
+      >
+        <img src="img/modelo-callejon-espalda.jpg" alt="Modelo femenina mostrando diseño trasero en callejón" />
+        <figcaption class="gallery-bar">
+          <span class="text-micro">ARCH-03 // BACK PRINT</span>
+          <span class="text-micro">AMPLIAR [+]</span>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-card reveal-on-scroll"
+        data-src="img/modelo-estudio-hueso.jpg"
+        data-code="ARCH-04 // ESTUDIO HUESO"
+        data-desc="Toma de estudio sobre fondo neutro destacando el lavado ácido y el hombro caído."
+      >
+        <img src="img/modelo-estudio-hueso.jpg" alt="Modelo en estudio con playera lavado ácido" />
+        <figcaption class="gallery-bar">
+          <span class="text-micro">ARCH-04 // ESTUDIO</span>
+          <span class="text-micro">AMPLIAR [+]</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. ESPECIFICACIONES TÉCNICAS Y MEDIDAS
+       ======================================================================== -->
+  <section id="especificaciones" class="specs-split">
+    <div class="specs-content reveal-on-scroll">
+      <p class="specs-eyebrow text-micro">CONSTRUCCIÓN DE PRENDA</p>
+      <h2 class="font-display">DETALLES TÉCNICOS</h2>
+
+      <div class="spec-row">
+        <span class="spec-label text-caption">01 / TEJIDO</span>
+        <span class="spec-value">100% Algodón peinado de alto gramaje (240 GSM) con estructura firme que mantiene la caída boxy.</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label text-caption">02 / LAVADO</span>
+        <span class="spec-value">Proceso de lavado ácido carbón pieza por pieza; cada playera presenta variaciones únicas en la textura.</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label text-caption">03 / ESTAMPADO</span>
+        <span class="spec-value">Serigrafía de alta densidad en tono crema arena envejecido al frente y espalda.</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label text-caption">04 / CUELLO</span>
+        <span class="spec-value">Rib acanalado grueso con costura reforzada de hombro a hombro y etiqueta interior.</span>
+      </div>
+
+      <div class="specs-actions">
+        <button id="openSizeModalSpecs" class="btn-ghost text-caption" type="button">
+          VER TABLA DE MEDIDAS EN CM
+        </button>
+      </div>
+    </div>
+
+    <div class="specs-media reveal-on-scroll">
+      <img src="img/playera-flatlay.jpg" alt="Detalle de corte y lavado de playera TWIN-OP" />
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <span class="text-micro">© 2026 TWIN-OP STREETWEAR. TODOS LOS DERECHOS RESERVADOS.</span>
+    <span class="text-micro">BELIEVE IN YOURSELF // MÉXICO</span>
+  </footer>
+
+  <!-- ========================================================================
+       OVERLAY + BOLSA LATERAL + GUÍA DE TALLAS + LIGHTBOX
+       ======================================================================== -->
+  <div id="overlay" class="overlay"></div>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Bolsa de compras">
+    <div class="drawer-header">
+      <span class="text-caption">TU BOLSA (<span id="drawerCount">0</span>)</span>
+      <button id="closeCartBtn" class="text-caption" type="button">CERRAR [✕]</button>
+    </div>
+
+    <div id="cartItemsContainer" class="drawer-body">
+      <p class="empty-cart-msg text-micro">Tu bolsa está vacía. Selecciona una talla para agregar.</p>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span class="text-caption">SUBTOTAL</span>
+        <strong id="cartSubtotal" class="subtotal-amount">$0 MXN</strong>
+      </div>
+      <button id="checkoutWhatsappBtn" class="btn-primary text-caption" type="button">
+        FINALIZAR PEDIDO POR WHATSAPP
+      </button>
+    </div>
+  </aside>
+
+  <div id="sizeModal" class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <h3 id="modalTitle" class="font-display modal-title">GUÍA DE MEDIDAS (CM)</h3>
+      <button id="closeSizeModal" class="text-caption" type="button">CERRAR [✕]</button>
+    </div>
+    <p class="modal-note text-micro">
+      CORTE BOXY OVERSIZED — SI BUSCAS UN FIT MÁS AJUSTADO, PIDE UNA TALLA MENOS.
+    </p>
+
+    <div class="table-responsive">
+      <table class="size-table">
+        <thead>
+          <tr>
+            <th>TALLA</th>
+            <th>ANCHO (PECHO)</th>
+            <th>LARGO TOTAL</th>
+            <th>MANGA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>S</strong></td>
+            <td>56 cm</td>
+            <td>70 cm</td>
+            <td>22 cm</td>
+          </tr>
+          <tr>
+            <td><strong>M</strong></td>
+            <td>59 cm</td>
+            <td>72 cm</td>
+            <td>23 cm</td>
+          </tr>
+          <tr>
+            <td><strong>L</strong></td>
+            <td>62 cm</td>
+            <td>75 cm</td>
+            <td>24 cm</td>
+          </tr>
+          <tr>
+            <td><strong>XL</strong></td>
+            <td>65 cm</td>
+            <td>77 cm</td>
+            <td>25 cm</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="lightboxModal" class="lightbox-box" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía">
+    <div class="lightbox-top">
+      <span id="lightboxCode" class="text-micro lightbox-code">ARCH-01</span>
+      <button id="closeLightboxBtn" class="text-caption" type="button">CERRAR [✕]</button>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+    <p id="lightboxDesc" class="lightbox-desc"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
